@@ -1,30 +1,45 @@
-Installation and Setup Guide
-
-Project Title
-
 Hospital Management System
 
-Requirements
+Computer Networks Semester Project
+
+Project Introduction
+
+This project is a Hospital Management System network designed and simulated using Cisco Packet Tracer.
+
+Project Objectives
+
+- Design a hospital network infrastructure.
+- Connect different hospital departments.
+- Configure routers and switches.
+- Implement IP addressing and DHCP.
+- Establish secure network communication.
+
+Technologies Used
 
 - Cisco Packet Tracer
-- Windows Operating System
-- GitHub access to download the project files
+- VLAN
+- DHCP
+- IP Addressing
+- Routing
+- VPN and IPsec
 
-Installation Steps
+Project Features
 
-1. Download the Hospital Management System.pkt file from this GitHub repository.
-2. Install Cisco Packet Tracer on your computer.
-3. Open Cisco Packet Tracer.
-4. Click on File and select Open.
-5. Browse and select the downloaded Hospital Management System.pkt file.
-6. Wait for the network topology to load.
-7. Review the network devices and their configurations.
-8. Use Packet Tracer simulation mode to examine network communication.
+- Hospital department connectivity.
+- Dynamic IP address allocation.
+- Network configuration.
+- Secure communication using VPN.
+- Network simulation and testing.
 
-Project Documentation
+Project Files
 
-Refer to the uploaded PDF file:
-Hospital Management System – Network Configuration Documentation.
+1. Hospital Management System.pkt
+2. Network Configuration Documentation.pdf
+3. INSTALLATION.md
+
+How to Run
+
+Refer to INSTALLATION.md for installation and setup instructions.
 
 Developed By
 
@@ -32,6 +47,10 @@ Name: Malaika Mahek
 
 Department: Information Technology
 
-University: Khwaja Fareed University of Engineering and Information Technology
+University: Khwaja Fareed University of Engineering and Information Technology Rahim Yar Khan
 
 Signature: Malaika Mahek
+
+Conclusion
+
+This project demonstrates practical knowledge of computer networking, network configuration, and network security using Cisco Packet Tracer.
